@@ -1,0 +1,133 @@
+[
+  {
+    "id": 1,
+    "category": "Refund",
+    "difficulty": "easy",
+    "email": "Hi, I haven't received my refund yet. Could you please check?",
+    "expectedReply": "Hi, Thanks for reaching out. I checked your refund request and it has been processed. Please allow 3-5 business days for the amount to reflect in your account. Let us know if you have any further questions.",
+    "keyPoints": [
+      "refund request",
+      "processed",
+      "3-5 business days",
+      "let us know"
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Billing",
+    "difficulty": "medium",
+    "email": "I was charged twice for my monthly subscription. Can you help?",
+    "expectedReply": "Hi, We're sorry for the inconvenience. We'll review your billing history and verify the duplicate charge. If an extra charge was made, we'll initiate the appropriate refund and update you shortly.",
+    "keyPoints": [
+      "apologize",
+      "billing history",
+      "duplicate charge",
+      "refund",
+      "update"
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Password/Login",
+    "difficulty": "easy",
+    "email": "I forgot my password and can't log in.",
+    "expectedReply": "Hi, You can reset your password using the 'Forgot Password' option on the login page. If you continue to face issues, please let us know.",
+    "keyPoints": [
+      "reset password",
+      "forgot password",
+      "login",
+      "let us know"
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Shipping",
+    "difficulty": "easy",
+    "email": "My order hasn't arrived yet.",
+    "expectedReply": "Hi, Sorry for the delay. We're checking your shipment status and will update you shortly.",
+    "keyPoints": [
+      "shipment",
+      "checking",
+      "update",
+      "shortly"
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Account",
+    "difficulty": "medium",
+    "email": "I'd like to update the email address associated with my account.",
+    "expectedReply": "Hi, We'd be happy to help. Please confirm your identity, and we'll update your email address as soon as possible.",
+    "keyPoints": [
+      "verify identity",
+      "update email",
+      "account",
+      "help"
+    ]
+  },
+  {
+    "id": 6,
+    "category": "Subscription",
+    "difficulty": "medium",
+    "email": "I want to cancel my subscription before it renews.",
+    "expectedReply": "Hi, We've received your cancellation request. Your subscription will not renew, and you'll continue to have access until the end of your current billing cycle.",
+    "keyPoints": [
+      "cancel subscription",
+      "renew",
+      "billing cycle",
+      "confirmation"
+    ]
+  },
+  {
+    "id": 7,
+    "category": "Feature Request",
+    "difficulty": "easy",
+    "email": "Could you please add dark mode to the application?",
+    "expectedReply": "Hi, Thank you for your suggestion. We'll share your feedback with our product team for consideration in future releases.",
+    "keyPoints": [
+      "thank",
+      "feedback",
+      "product team",
+      "future release"
+    ]
+  },
+  {
+    "id": 8,
+    "category": "Bug Report",
+    "difficulty": "medium",
+    "email": "The application crashes every time I click the Save button.",
+    "expectedReply": "Hi, We're sorry for the inconvenience. We've shared the issue with our engineering team. Please let us know your browser version and any screenshots that may help us investigate.",
+    "keyPoints": [
+      "apologize",
+      "engineering team",
+      "browser version",
+      "screenshots"
+    ]
+  },
+  {
+    "id": 9,
+    "category": "Meeting",
+    "difficulty": "easy",
+    "email": "Can we schedule a product demo for next week?",
+    "expectedReply": "Hi, We'd be happy to schedule a product demonstration. Please let us know your preferred date and time, and we'll arrange the meeting.",
+    "keyPoints": [
+      "schedule",
+      "product demo",
+      "date",
+      "time"
+    ]
+  },
+  {
+    "id": 10,
+    "category": "General",
+    "difficulty": "easy",
+    "email": "Thank you for your quick support!",
+    "expectedReply": "Hi, You're very welcome! We're glad we could help. Please don't hesitate to reach out if you need any further assistance.",
+    "keyPoints": [
+      "welcome",
+      "glad",
+      "help",
+      "reach out"
+    ]
+  }
+]

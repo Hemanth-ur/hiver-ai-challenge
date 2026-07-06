@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "category": "Refund",
+    "email": "Hi, I haven't received my refund yet. Could you please check?",
+    "expectedReply": "Hi, Thanks for reaching out. I checked your refund request and it has been processed. Please allow 3-5 business days for the amount to reflect in your account. Let us know if you have any further questions.",
+    "generatedReply": "Subject: Re: Refund Inquiry\n\nHi [Customer Name],\n\nI'm sorry to hear you haven't received your refund yet. I understand this can be frustrating.\n\nTo help me check the status for you, please reply with your order number.\n\nOnce I have that, I'll investigate immediately and get back to you with an update.\n\nThanks,\n\n[Your Name]\nCustomer Support",
+    "keyPoints": [
+      "refund request",
+      "processed",
+      "3-5 business days",
+      "let us know"
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Password/Login",
+    "email": "I forgot my password and can't log in.",
+    "expectedReply": "Hi, You can reset your password using the 'Forgot Password' option on the login page. If you continue to face issues, please let us know.",
+    "generatedReply": "Subject: Re: Forgot My Password\n\nHello!\n\nNo problem at all, we can certainly help you get back into your account!\n\nTo reset your password, please follow these steps:\n1.  Go to our login page.\n2.  Click on the \"**Forgot Password?**\" link.\n3.  Enter your email address and submit.\n\nYou'll then receive an email with instructions to create a new password. Please check your spam or junk folder if you don't see it within a few minutes.\n\nIf you have any further trouble, just reply to this email, and we'll be happy to assist you!\n\nBest regards,\n\n[Your Name/Company Support Team]",
+    "keyPoints": [
+      "reset password",
+      "forgot password",
+      "login",
+      "let us know"
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Shipping",
+    "email": "My order hasn't arrived yet.",
+    "expectedReply": "Hi, Sorry for the delay. We're checking your shipment status and will update you shortly.",
+    "generatedReply": "Subject: Checking on Your Order Status - [Your Company Name]\n\nHello there,\n\nI'm so sorry to hear your order hasn't arrived yet. I understand how frustrating it can be when you're eagerly awaiting a package.\n\nTo help me look into this for you right away, could you please provide your order number or the email address used for your purchase?\n\nOnce I have this information, I'll promptly check its status and provide you with an update.\n\nThanks for your patience, and I look forward to assisting you.\n\nBest regards,\n\n[Your Name]\nCustomer Support Team\n[Your Company Name]",
+    "keyPoints": [
+      "shipment",
+      "checking",
+      "update",
+      "shortly"
+    ]
+  }
+]
