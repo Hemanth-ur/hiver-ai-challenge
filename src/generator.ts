@@ -1,4 +1,4 @@
-import { generateReply } from "./llm/client";
+import { generateSuggestedResponse } from "./llm/client";
 import { EmailExample, Prediction } from "./types";
 
 export async function generatePredictions(
@@ -12,7 +12,7 @@ export async function generatePredictions(
     console.log(`Generating reply for Email ${email.id}...`);
 
     const generatedReply =
-      await generateReply(email.email);
+      await generateSuggestedResponse(email.email);
 
     predictions.push({
       id: email.id,
